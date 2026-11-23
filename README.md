@@ -1,6 +1,6 @@
 ### Hi, I'm Rod 👋
 
-I'm an architect and engineering leader with 21 years of building software, from the first whiteboard sketch to production. Right now I'm an Enterprise Application Architect at AMH (American Homes 4 Rent), helping rethink how developers work: AI tools like Claude and MCP servers, automated DevOps, and security checks early in the process, all within SOC 2 controls.
+I'm an architect and engineering leader with 21 years of building software, from the first whiteboard sketch to production. Right now I'm an Enterprise Application Architect at a major real estate company, helping rethink how developers work: AI tools like Claude and MCP servers, automated DevOps, and security checks early in the process, all within SOC 2 controls.
 
 I like getting different teams pulling in the same direction, setting standards that stick, and helping teams build with AI at scale.
 
