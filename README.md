@@ -17,4 +17,4 @@ Claude · MCP servers · Python · TypeScript · C# / .NET · Next.js · Angular
 
 **Find me**
 
-[LinkedIn](https://www.linkedin.com/in/rodmjay) · [Resume and recommendations](https://github.com/rodmjay/ResumePro)
+[LinkedIn](https://www.linkedin.com/in/rodmjay) · [Resume and recommendations](https://rodmjay.com/)
